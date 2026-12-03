@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">Thean Scan</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_scan">ស្កេនមេរោគ</string>
+    <string name="nav_watchlist">បញ្ជីសង្ស័យ</string>
+    <string name="nav_apps">កម្មវិធីទាំងអស់</string>
+
+    <!-- Header & Device Card -->
+    <string name="header_title">Thean Malware Scanner</string>
+    <string name="header_subtitle">ប្រព័ន្ធត្រួតពិនិត្យសុវត្ថិភាពកម្មវិធីក្នុងទូរសព្ទ</string>
+    <string name="device_model_unchecked">ម៉ូដែល៖ មិនទាន់ពិនិត្យ</string>
+    <string name="device_model_format">ម៉ូដែល៖ %1$s</string>
+    <string name="device_os_format">Android %1$s (API %2$d)</string>
+    <string name="device_patch_format">Security Patch: %1$s</string>
+    <string name="btn_check_model">ពិនិត្យម៉ូដែលទូរសព្ទ</string>
+
+    <!-- Primary Scan Actions -->
+    <string name="btn_scan_malware">ស្វែងរកកម្មវិធីមេរោគ</string>
+    <string name="btn_scanning">កំពុងស្កេន…</string>
+    <string name="btn_remove_malware">លុបកម្មវិធីមេរោគ</string>
+    <string name="btn_remove_count">លុបកម្មវិធីមេរោគ (%1$d)</string>
+
+    <!-- Results Section -->
+    <string name="section_found_apps">បញ្ជីកម្មវិធីដែលរកឃើញ</string>
+    <string name="scan_prompt_title">ត្រៀមខ្លួនរួចរាល់សម្រាប់ការស្កេន</string>
+    <string name="scan_prompt_body">ចុចប៊ូតុង «ស្វែងរកកម្មវិធីមេរោគ» ដើម្បីពិនិត្យកម្មវិធីដែលបានដំឡើងធៀបនឹងបញ្ជីសង្ស័យ។</string>
+    <string name="no_malware_found">មិនមានកម្មវិធីមេរោគក្នុងបញ្ជីសង្ស័យត្រូវបានរកឃើញទេ។</string>
+    <string name="scan_summary_format">បានពិនិត្យកម្មវិធី %1$d ធៀបនឹងបញ្ជីសង្ស័យ %2$d</string>
+    <string name="select_all">ជ្រើសទាំងអស់</string>
+    <string name="clear_selection">ដកការជ្រើស</string>
+    <string name="badge_default_rule">បញ្ជីដើម</string>
+    <string name="badge_custom_rule">បន្ថែមផ្ទាល់ខ្លួន</string>
+    <string name="risky_perms_label">សិទ្ធិសំខាន់ៗ៖ %1$s</string>
+
+    <!-- Dialogs & Feedback -->
+    <string name="dialog_select_first_title">ជ្រើសរើសកម្មវិធី</string>
+    <string name="dialog_select_first_msg">សូមជ្រើសរើស package នៅក្នុងបញ្ជីជាមុនសិន។</string>
+    <string name="dialog_confirm_title">បញ្ជាក់ការលុប</string>
+    <string name="dialog_confirm_body">តើអ្នកប្រាកដជាចង់លុបកម្មវិធីចំនួន %1$d នេះចេញពីទូរសព្ទមែនទេ?</string>
+    <string name="btn_confirm_uninstall">យល់ព្រមលុប</string>
+    <string name="btn_cancel">បោះបង់</string>
+    <string name="btn_ok">យល់ព្រម</string>
+    <string name="dialog_results_title">លទ្ធផលលុប</string>
+    <string name="uninstall_success_format">✅ %1$s: លុបបានជោគជ័យ</string>
+    <string name="uninstall_fail_format">❌ %1$s: បរាជ័យ ឬបានបោះបង់</string>
+
+    <!-- Watchlist Screen -->
+    <string name="watchlist_title">បញ្ជី Package សង្ស័យ</string>
+    <string name="watchlist_subtitle">បន្ថែមឈ្មោះ package មួយក្នុងមួយជួរ ដូចឯកសារ suspicious_packages.txt</string>
+    <string name="watchlist_input_hint">ឧទាហរណ៍៖ com.example.badapp</string>
+    <string name="btn_add_package">បន្ថែមទៅបញ្ជី</string>
+    <string name="btn_import_txt">នាំចូល .txt</string>
+    <string name="btn_export_txt">នាំចេញ .txt</string>
+    <string name="watchlist_count_format">សរុប %1$d package ក្នុងបញ្ជី</string>
+    <string name="watchlist_added_msg">បានបន្ថែម %1$d package ថ្មី</string>
+    <string name="watchlist_invalid_msg">សូមបញ្ចូលឈ្មោះ package ឱ្យបានត្រឹមត្រូវ</string>
+    <string name="watchlist_exported_msg">បានរក្សាទុកបញ្ជី .txt ជោគជ័យ</string>
+
+    <!-- Apps Audit Screen -->
+    <string name="apps_title">កម្មវិធីអ្នកប្រើប្រាស់ក្នុងទូរសព្ទ</string>
+    <string name="apps_search_hint">ស្វែងរកឈ្មោះកម្មវិធី ឬ package…</string>
+    <string name="apps_empty">រកមិនឃើញកម្មវិធីដែលត្រូវនឹងការស្វែងរកទេ។</string>
+    <string name="btn_flag_suspicious">ដាក់ក្នុងបញ្ជីសង្ស័យ</string>
+    <string name="btn_already_flagged">នៅក្នុងបញ្ជីសង្ស័យ</string>
+    <string name="btn_app_settings">ព័ត៌មានកម្មវិធី</string>
+    <string name="apps_refresh">ធ្វើបច្ចុប្បន្នភាព</string>
+    <string name="apps_count_format">កម្មវិធីដែលបានរកឃើញ៖ %1$d</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_shield_banner">រូបភាពខែលការពារសុវត្ថិភាព</string>
+    <string name="cd_device_icon">រូបតំណាងទូរសព្ទ</string>
+    <string name="cd_scan_icon">រូបតំណាងស្កេន</string>
+    <string name="cd_remove_icon">រូបតំណាងលុបកម្មវិធី</string>
+    <string name="cd_delete_rule">លុបចេញពីបញ្ជីសង្ស័យ</string>
+    <string name="cd_app_icon">រូបតំណាងកម្មវិធី %1$s</string>
+</resources>

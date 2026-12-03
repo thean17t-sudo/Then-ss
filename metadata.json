@@ -1,0 +1,6 @@
+{
+  "name": "Thean Scan",
+  "description": "Khmer-first Android malware scanner and suspicious package inspector that scans installed apps against a customizable watchlist and launches safe system uninstalls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
